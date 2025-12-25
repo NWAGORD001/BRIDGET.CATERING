@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bridget's Catering Services</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',Arial,sans-serif;
+}
+
+body{
+  background:#0b0b0b;
+  color:#f5f5f5;
+  line-height:1.6;
+}
+
+/* HERO */
+header{
+  background:linear-gradient(135deg,#000,#1a1a1a);
+  padding:90px 20px;
+  text-align:center;
+  border-bottom:2px solid #d4af37;
+}
+
+header h1{
+  font-size:3rem;
+  color:#d4af37;
+  margin-bottom:15px;
+}
+
+header p{
+  max-width:700px;
+  margin:auto;
+  color:#ddd;
+  font-size:1.15rem;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:30px;
+  padding:15px 38px;
+  background:#d4af37;
+  color:#000;
+  text-decoration:none;
+  font-weight:bold;
+  border-radius:30px;
+  transition:.3s;
+}
+
+.btn:hover{
+  background:#b8962e;
+}
+
+/* SECTIONS */
+section{
+  padding:75px 20px;
+  max-width:1150px;
+  margin:auto;
+}
+
+.section-title{
+  text-align:center;
+  font-size:2.3rem;
+  color:#d4af37;
+  margin-bottom:50px;
+}
+
+/* ABOUT */
+.about{
+  text-align:center;
+  max-width:850px;
+  margin:auto;
+  color:#ddd;
+  font-size:1.1rem;
+}
+
+/* SERVICES */
+.services{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:25px;
+}
+
+.service-box{
+  background:#151515;
+  padding:30px;
+  border-radius:15px;
+  border:1px solid #2a2a2a;
+  text-align:center;
+  transition:.3s;
+}
+
+.service-box:hover{
+  transform:translateY(-6px);
+  border-color:#d4af37;
+}
+
+.service-box h3{
+  color:#d4af37;
+  margin-bottom:12px;
+}
+
+/* FOOD LIST */
+.food-list{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:18px;
+}
+
+.food-item{
+  background:#141414;
+  padding:18px;
+  border-radius:12px;
+  border:1px solid #2a2a2a;
+  text-align:center;
+}
+
+/* GALLERY */
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.gallery img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  border-radius:14px;
+  border:1px solid #333;
+  transition:.3s;
+}
+
+.gallery img:hover{
+  transform:scale(1.05);
+  border-color:#d4af37;
+}
+
+/* TESTIMONIALS */
+.testimonials{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+}
+
+.testimonial{
+  background:#151515;
+  padding:28px;
+  border-radius:15px;
+  border:1px solid #2a2a2a;
+}
+
+.testimonial p{
+  font-style:italic;
+  color:#ddd;
+}
+
+.testimonial h4{
+  margin-top:15px;
+  color:#d4af37;
+}
+
+/* FORM */
+form{
+  max-width:600px;
+  margin:auto;
+  background:#141414;
+  padding:35px;
+  border-radius:18px;
+  border:1px solid #2a2a2a;
+}
+
+input, textarea{
+  width:100%;
+  padding:14px;
+  margin-bottom:15px;
+  border:none;
+  border-radius:8px;
+  outline:none;
+}
+
+textarea{
+  resize:none;
+}
+
+form button{
+  width:100%;
+  padding:15px;
+  background:#d4af37;
+  color:#000;
+  font-weight:bold;
+  border:none;
+  border-radius:30px;
+  cursor:pointer;
+}
+
+form button:hover{
+  background:#b8962e;
+}
+
+/* CONTACT */
+.contact{
+  background:#111;
+  text-align:center;
+  padding:70px 20px;
+  border-top:2px solid #d4af37;
+}
+
+footer{
+  text-align:center;
+  padding:25px;
+  color:#888;
+  background:#0a0a0a;
+}
+
+@media(max-width:600px){
+  header h1{font-size:2.3rem;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Bridget's Catering Services</h1>
+  <p>Premium Catering for Weddings, Parties, Corporate Events & Special Occasions</p>
+  <a class="btn" href="https://wa.me/2349044785578" target="_blank">Book on WhatsApp</a>
+</header>
+
+<section>
+  <h2 class="section-title">About Bridget</h2>
+  <p class="about">
+    Bridget is a professional caterer known for delicious meals, excellent hygiene,
+    and elegant presentation. She delivers outstanding food experiences that guests
+    remember long after the event.
+  </p>
+</section>
+
+<section>
+  <h2 class="section-title">Our Catering Services</h2>
+  <div class="services">
+    <div class="service-box"><h3>Wedding Catering</h3><p>Elegant meals for your big day.</p></div>
+    <div class="service-box"><h3>Birthday Parties</h3><p>Fun and tasty menus.</p></div>
+    <div class="service-box"><h3>Corporate Events</h3><p>Office meetings & conferences.</p></div>
+    <div class="service-box"><h3>Outdoor Events</h3><p>Perfect for open spaces.</p></div>
+    <div class="service-box"><h3>House Parties</h3><p>Private gatherings.</p></div>
+    <div class="service-box"><h3>Naming Ceremonies</h3><p>Traditional & modern dishes.</p></div>
+    <div class="service-box"><h3>Burial Events</h3><p>Respectful & organized service.</p></div>
+    <div class="service-box"><h3>Home Orders</h3><p>Fresh meals on demand.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Our Food Specialties</h2>
+  <div class="food-list">
+    <div class="food-item">Jollof Rice</div>
+    <div class="food-item">Fried Rice</div>
+    <div class="food-item">Ofada Rice</div>
+    <div class="food-item">Egusi Soup</div>
+    <div class="food-item">Vegetable Soup</div>
+    <div class="food-item">Banga Soup</div>
+    <div class="food-item">Grilled Chicken</div>
+    <div class="food-item">Assorted Meat</div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Food Gallery</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1604909053191-58e6b6b59c0c">
+    <img src="https://images.unsplash.com/photo-1600628422019-3d81abec7b32">
+    <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe">
+    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38">
+    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836">
+    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c">
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">What Our Clients Say</h2>
+  <div class="testimonials">
+    <div class="testimonial">
+      <p>"The food was amazing and well presented. Guests couldn’t stop talking about it."</p>
+      <h4>— Mrs. Adebayo</h4>
+    </div>
+    <div class="testimonial">
+      <p>"Professional service, delicious meals, and timely delivery."</p>
+      <h4>— Mr. Johnson</h4>
+    </div>
+    <div class="testimonial">
+      <p>"Highly recommended! She handled our event perfectly."</p>
+      <h4>— Chioma N.</h4>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Request a Quote</h2>
+  <form onsubmit="sendToWhatsApp(); return false;">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="tel" id="phone" placeholder="Phone Number" required>
+    <input type="text" id="event" placeholder="Event Type">
+    <textarea rows="4" id="message" placeholder="Tell us about your event"></textarea>
+    <button type="submit">Send Request</button>
+  </form>
+</section>
+
+<section class="contact">
+  <p>Let us handle the food while you enjoy your event</p>
+  <a class="btn" href="https://wa.me/2349044785578" target="_blank">Contact Bridget Now</a>
+</section>
+
+<footer>
+  © 2025 Bridget's Catering Services. All Rights Reserved.
+</footer>
+
+<script>
+function sendToWhatsApp() {
+  var name = document.getElementById("name").value;
+  var phone = document.getElementById("phone").value;
+  var event = document.getElementById("event").value;
+  var message = document.getElementById("message").value;
+
+  var whatsappNumber = "2349044785578"; // your WhatsApp number
+
+  var text =
+    "Hello Bridget, I would like to request a quote.%0A%0A" +
+    "Name: " + name + "%0A" +
+    "Phone: " + phone + "%0A" +
+    "Event Type: " + event + "%0A" +
+    "Details: " + message;
+
+  var url = "https://wa.me/" + whatsappNumber + "?text=" + text;
+  window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
